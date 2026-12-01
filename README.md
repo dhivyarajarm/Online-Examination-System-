@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225040076
+# Name:DHIVYA R
+# Date:1/12/2026
 
 
 # AIM:
@@ -38,6 +38,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
+<img width="2380" height="1336" alt="se6use" src="https://github.com/user-attachments/assets/ead65841-3778-4112-8959-e0e7afd62a25" />
 
 
 
