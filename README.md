@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:212225040076
-# Name:DHIVYA R
-# Date:1/12/2026
+# Reg No: 212225040076
+# Name: DHIVYA R
+# Date: 1/12/2026
 
 
 # AIM:
@@ -37,8 +37,8 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
+<img width="1917" height="1027" alt="Screenshot 2026-10-23 105612" src="https://github.com/user-attachments/assets/9bef2871-47c8-427d-97f2-3373fb457561" />
 
-<img width="2380" height="1336" alt="se6use" src="https://github.com/user-attachments/assets/ead65841-3778-4112-8959-e0e7afd62a25" />
 
 
 
@@ -59,6 +59,8 @@ Visually express any specific needs of a system and disseminate that information
 Create detailed charts that…
 
 
+<img width="797" height="592" alt="646488913-2813ad81-6931-487d-838d-8d04b31a90b7" src="https://github.com/user-attachments/assets/2779cf8d-d073-4f9b-94b6-7080d4a5c20c" />
+
 
 # COMMUNICTION DIAGRAM:
 
@@ -67,7 +69,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
-
+<img width="815" height="702" alt="Screenshot 2026-09-04 140809" src="https://github.com/user-attachments/assets/8dffe009-57c3-40c5-8573-e363652b747e" />
 
 # PACKAGE DIAGRAM:
 
@@ -78,6 +80,7 @@ organization of the layered architecture within any UML classifier, such as a so
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
 
+<img width="1920" height="1080" alt="Screenshot (45)" src="https://github.com/user-attachments/assets/48b3a1b0-e7ca-4353-810a-61fdb46abb3d" />
 
 
 
@@ -97,6 +100,8 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+
+<img width="650" height="764" alt="Screenshot 2026-09-04 140903" src="https://github.com/user-attachments/assets/317a6771-ea67-473f-99ba-bdd3543512b6" />
 
 
 
@@ -118,7 +123,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
-
+<img width="754" height="750" alt="Screenshot 2026-09-04 140921" src="https://github.com/user-attachments/assets/25e4f988-cb79-43aa-bd40-4fe9603b6c04" />
 
 
 
